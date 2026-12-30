@@ -870,3 +870,9 @@ Code released under the MIT License. Copyright (c) 2026 Silent. See
 [LICENSE](https://github.com/SebSilent/Droso/blob/main/LICENSE).
 
 The BANC v888 connectome data is licensed CC BY 4.0 by its authors.
+
+---
+
+If this work is useful, you can support it on Ko-fi: https://ko-fi.com/sebsilent
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sebsilent)
